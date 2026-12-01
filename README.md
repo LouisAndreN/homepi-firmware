@@ -68,4 +68,4 @@ proven bootloader rollback. The NILM application is in development.
 
 ## License
 
-Apache License 2.0, see [LICENSE](LICENSE).
+Copyright (c) 2026 Louis-André Nicolas. All rights reserved. This repository is published to be read and evaluated; no license is granted to use, copy, modify or redistribute it. See [LICENSE](LICENSE).
